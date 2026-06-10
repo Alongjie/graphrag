@@ -1,0 +1,423 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">
+    <url>
+        <loc>https://alongjie.github.io/graphrag/</loc>
+        <lastmod>2026-06-10</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="en" href="https://alongjie.github.io/graphrag/"/>
+        <xhtml:link rel="alternate" hreflang="zh" href="https://alongjie.github.io/graphrag/zh/"/>
+    </url>
+    <url>
+        <loc>https://alongjie.github.io/graphrag/blog_posts/</loc>
+        <lastmod>2026-06-10</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="en" href="https://alongjie.github.io/graphrag/blog_posts/"/>
+        <xhtml:link rel="alternate" hreflang="zh" href="https://alongjie.github.io/graphrag/zh/blog_posts/"/>
+    </url>
+    <url>
+        <loc>https://alongjie.github.io/graphrag/cli/</loc>
+        <lastmod>2026-06-10</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="en" href="https://alongjie.github.io/graphrag/cli/"/>
+        <xhtml:link rel="alternate" hreflang="zh" href="https://alongjie.github.io/graphrag/zh/cli/"/>
+    </url>
+    <url>
+        <loc>https://alongjie.github.io/graphrag/developing/</loc>
+        <lastmod>2026-06-10</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="en" href="https://alongjie.github.io/graphrag/developing/"/>
+        <xhtml:link rel="alternate" hreflang="zh" href="https://alongjie.github.io/graphrag/zh/developing/"/>
+    </url>
+    <url>
+        <loc>https://alongjie.github.io/graphrag/get_started/</loc>
+        <lastmod>2026-06-10</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="en" href="https://alongjie.github.io/graphrag/get_started/"/>
+        <xhtml:link rel="alternate" hreflang="zh" href="https://alongjie.github.io/graphrag/zh/get_started/"/>
+    </url>
+    <url>
+        <loc>https://alongjie.github.io/graphrag/visualization_guide/</loc>
+        <lastmod>2026-06-10</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="en" href="https://alongjie.github.io/graphrag/visualization_guide/"/>
+        <xhtml:link rel="alternate" hreflang="zh" href="https://alongjie.github.io/graphrag/zh/visualization_guide/"/>
+    </url>
+    <url>
+        <loc>https://alongjie.github.io/graphrag/config/init/</loc>
+        <lastmod>2026-06-10</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="en" href="https://alongjie.github.io/graphrag/config/init/"/>
+        <xhtml:link rel="alternate" hreflang="zh" href="https://alongjie.github.io/graphrag/zh/config/init/"/>
+    </url>
+    <url>
+        <loc>https://alongjie.github.io/graphrag/config/models/</loc>
+        <lastmod>2026-06-10</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="en" href="https://alongjie.github.io/graphrag/config/models/"/>
+        <xhtml:link rel="alternate" hreflang="zh" href="https://alongjie.github.io/graphrag/zh/config/models/"/>
+    </url>
+    <url>
+        <loc>https://alongjie.github.io/graphrag/config/overview/</loc>
+        <lastmod>2026-06-10</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="en" href="https://alongjie.github.io/graphrag/config/overview/"/>
+        <xhtml:link rel="alternate" hreflang="zh" href="https://alongjie.github.io/graphrag/zh/config/overview/"/>
+    </url>
+    <url>
+        <loc>https://alongjie.github.io/graphrag/config/yaml/</loc>
+        <lastmod>2026-06-10</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="en" href="https://alongjie.github.io/graphrag/config/yaml/"/>
+        <xhtml:link rel="alternate" hreflang="zh" href="https://alongjie.github.io/graphrag/zh/config/yaml/"/>
+    </url>
+    <url>
+        <loc>https://alongjie.github.io/graphrag/data/operation_dulce/ABOUT/</loc>
+        <lastmod>2026-06-10</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="en" href="https://alongjie.github.io/graphrag/data/operation_dulce/ABOUT/"/>
+        <xhtml:link rel="alternate" hreflang="zh" href="https://alongjie.github.io/graphrag/zh/data/operation_dulce/ABOUT/"/>
+    </url>
+    <url>
+        <loc>https://alongjie.github.io/graphrag/data/operation_dulce/Operation%20Dulce%20v2%201%201/</loc>
+        <lastmod>2026-06-10</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="en" href="https://alongjie.github.io/graphrag/data/operation_dulce/Operation%20Dulce%20v2%201%201/"/>
+        <xhtml:link rel="alternate" hreflang="zh" href="https://alongjie.github.io/graphrag/zh/data/operation_dulce/Operation%20Dulce%20v2%201%201/"/>
+    </url>
+    <url>
+        <loc>https://alongjie.github.io/graphrag/examples_notebooks/inputs/operation%20dulce/ABOUT/</loc>
+        <lastmod>2026-06-10</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="en" href="https://alongjie.github.io/graphrag/examples_notebooks/inputs/operation%20dulce/ABOUT/"/>
+        <xhtml:link rel="alternate" hreflang="zh" href="https://alongjie.github.io/graphrag/zh/examples_notebooks/inputs/operation%20dulce/ABOUT/"/>
+    </url>
+    <url>
+        <loc>https://alongjie.github.io/graphrag/examples_notebooks/inputs/operation%20dulce/Operation%20Dulce%20v2%201%201/</loc>
+        <lastmod>2026-06-10</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="en" href="https://alongjie.github.io/graphrag/examples_notebooks/inputs/operation%20dulce/Operation%20Dulce%20v2%201%201/"/>
+        <xhtml:link rel="alternate" hreflang="zh" href="https://alongjie.github.io/graphrag/zh/examples_notebooks/inputs/operation%20dulce/Operation%20Dulce%20v2%201%201/"/>
+    </url>
+    <url>
+        <loc>https://alongjie.github.io/graphrag/index/architecture/</loc>
+        <lastmod>2026-06-10</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="en" href="https://alongjie.github.io/graphrag/index/architecture/"/>
+        <xhtml:link rel="alternate" hreflang="zh" href="https://alongjie.github.io/graphrag/zh/index/architecture/"/>
+    </url>
+    <url>
+        <loc>https://alongjie.github.io/graphrag/index/byog/</loc>
+        <lastmod>2026-06-10</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="en" href="https://alongjie.github.io/graphrag/index/byog/"/>
+        <xhtml:link rel="alternate" hreflang="zh" href="https://alongjie.github.io/graphrag/zh/index/byog/"/>
+    </url>
+    <url>
+        <loc>https://alongjie.github.io/graphrag/index/default_dataflow/</loc>
+        <lastmod>2026-06-10</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="en" href="https://alongjie.github.io/graphrag/index/default_dataflow/"/>
+        <xhtml:link rel="alternate" hreflang="zh" href="https://alongjie.github.io/graphrag/zh/index/default_dataflow/"/>
+    </url>
+    <url>
+        <loc>https://alongjie.github.io/graphrag/index/inputs/</loc>
+        <lastmod>2026-06-10</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="en" href="https://alongjie.github.io/graphrag/index/inputs/"/>
+        <xhtml:link rel="alternate" hreflang="zh" href="https://alongjie.github.io/graphrag/zh/index/inputs/"/>
+    </url>
+    <url>
+        <loc>https://alongjie.github.io/graphrag/index/methods/</loc>
+        <lastmod>2026-06-10</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="en" href="https://alongjie.github.io/graphrag/index/methods/"/>
+        <xhtml:link rel="alternate" hreflang="zh" href="https://alongjie.github.io/graphrag/zh/index/methods/"/>
+    </url>
+    <url>
+        <loc>https://alongjie.github.io/graphrag/index/outputs/</loc>
+        <lastmod>2026-06-10</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="en" href="https://alongjie.github.io/graphrag/index/outputs/"/>
+        <xhtml:link rel="alternate" hreflang="zh" href="https://alongjie.github.io/graphrag/zh/index/outputs/"/>
+    </url>
+    <url>
+        <loc>https://alongjie.github.io/graphrag/index/overview/</loc>
+        <lastmod>2026-06-10</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="en" href="https://alongjie.github.io/graphrag/index/overview/"/>
+        <xhtml:link rel="alternate" hreflang="zh" href="https://alongjie.github.io/graphrag/zh/index/overview/"/>
+    </url>
+    <url>
+        <loc>https://alongjie.github.io/graphrag/prompt_tuning/auto_prompt_tuning/</loc>
+        <lastmod>2026-06-10</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="en" href="https://alongjie.github.io/graphrag/prompt_tuning/auto_prompt_tuning/"/>
+        <xhtml:link rel="alternate" hreflang="zh" href="https://alongjie.github.io/graphrag/zh/prompt_tuning/auto_prompt_tuning/"/>
+    </url>
+    <url>
+        <loc>https://alongjie.github.io/graphrag/prompt_tuning/manual_prompt_tuning/</loc>
+        <lastmod>2026-06-10</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="en" href="https://alongjie.github.io/graphrag/prompt_tuning/manual_prompt_tuning/"/>
+        <xhtml:link rel="alternate" hreflang="zh" href="https://alongjie.github.io/graphrag/zh/prompt_tuning/manual_prompt_tuning/"/>
+    </url>
+    <url>
+        <loc>https://alongjie.github.io/graphrag/prompt_tuning/overview/</loc>
+        <lastmod>2026-06-10</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="en" href="https://alongjie.github.io/graphrag/prompt_tuning/overview/"/>
+        <xhtml:link rel="alternate" hreflang="zh" href="https://alongjie.github.io/graphrag/zh/prompt_tuning/overview/"/>
+    </url>
+    <url>
+        <loc>https://alongjie.github.io/graphrag/query/drift_search/</loc>
+        <lastmod>2026-06-10</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="en" href="https://alongjie.github.io/graphrag/query/drift_search/"/>
+        <xhtml:link rel="alternate" hreflang="zh" href="https://alongjie.github.io/graphrag/zh/query/drift_search/"/>
+    </url>
+    <url>
+        <loc>https://alongjie.github.io/graphrag/query/global_search/</loc>
+        <lastmod>2026-06-10</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="en" href="https://alongjie.github.io/graphrag/query/global_search/"/>
+        <xhtml:link rel="alternate" hreflang="zh" href="https://alongjie.github.io/graphrag/zh/query/global_search/"/>
+    </url>
+    <url>
+        <loc>https://alongjie.github.io/graphrag/query/local_search/</loc>
+        <lastmod>2026-06-10</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="en" href="https://alongjie.github.io/graphrag/query/local_search/"/>
+        <xhtml:link rel="alternate" hreflang="zh" href="https://alongjie.github.io/graphrag/zh/query/local_search/"/>
+    </url>
+    <url>
+        <loc>https://alongjie.github.io/graphrag/query/overview/</loc>
+        <lastmod>2026-06-10</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="en" href="https://alongjie.github.io/graphrag/query/overview/"/>
+        <xhtml:link rel="alternate" hreflang="zh" href="https://alongjie.github.io/graphrag/zh/query/overview/"/>
+    </url>
+    <url>
+        <loc>https://alongjie.github.io/graphrag/query/question_generation/</loc>
+        <lastmod>2026-06-10</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="en" href="https://alongjie.github.io/graphrag/query/question_generation/"/>
+        <xhtml:link rel="alternate" hreflang="zh" href="https://alongjie.github.io/graphrag/zh/query/question_generation/"/>
+    </url>
+    <url>
+        <loc>https://alongjie.github.io/graphrag/query/notebooks/overview/</loc>
+        <lastmod>2026-06-10</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="en" href="https://alongjie.github.io/graphrag/query/notebooks/overview/"/>
+        <xhtml:link rel="alternate" hreflang="zh" href="https://alongjie.github.io/graphrag/zh/query/notebooks/overview/"/>
+    </url>
+    <url>
+        <loc>https://alongjie.github.io/graphrag/zh/</loc>
+        <lastmod>2026-06-10</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="zh" href="https://alongjie.github.io/graphrag/zh/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://alongjie.github.io/graphrag/"/>
+    </url>
+    <url>
+        <loc>https://alongjie.github.io/graphrag/zh/blog_posts/</loc>
+        <lastmod>2026-06-10</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="zh" href="https://alongjie.github.io/graphrag/zh/blog_posts/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://alongjie.github.io/graphrag/blog_posts/"/>
+    </url>
+    <url>
+        <loc>https://alongjie.github.io/graphrag/zh/cli/</loc>
+        <lastmod>2026-06-10</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="zh" href="https://alongjie.github.io/graphrag/zh/cli/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://alongjie.github.io/graphrag/cli/"/>
+    </url>
+    <url>
+        <loc>https://alongjie.github.io/graphrag/zh/developing/</loc>
+        <lastmod>2026-06-10</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="zh" href="https://alongjie.github.io/graphrag/zh/developing/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://alongjie.github.io/graphrag/developing/"/>
+    </url>
+    <url>
+        <loc>https://alongjie.github.io/graphrag/zh/get_started/</loc>
+        <lastmod>2026-06-10</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="zh" href="https://alongjie.github.io/graphrag/zh/get_started/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://alongjie.github.io/graphrag/get_started/"/>
+    </url>
+    <url>
+        <loc>https://alongjie.github.io/graphrag/zh/visualization_guide/</loc>
+        <lastmod>2026-06-10</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="zh" href="https://alongjie.github.io/graphrag/zh/visualization_guide/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://alongjie.github.io/graphrag/visualization_guide/"/>
+    </url>
+    <url>
+        <loc>https://alongjie.github.io/graphrag/zh/config/init/</loc>
+        <lastmod>2026-06-10</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="zh" href="https://alongjie.github.io/graphrag/zh/config/init/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://alongjie.github.io/graphrag/config/init/"/>
+    </url>
+    <url>
+        <loc>https://alongjie.github.io/graphrag/zh/config/models/</loc>
+        <lastmod>2026-06-10</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="zh" href="https://alongjie.github.io/graphrag/zh/config/models/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://alongjie.github.io/graphrag/config/models/"/>
+    </url>
+    <url>
+        <loc>https://alongjie.github.io/graphrag/zh/config/overview/</loc>
+        <lastmod>2026-06-10</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="zh" href="https://alongjie.github.io/graphrag/zh/config/overview/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://alongjie.github.io/graphrag/config/overview/"/>
+    </url>
+    <url>
+        <loc>https://alongjie.github.io/graphrag/zh/config/yaml/</loc>
+        <lastmod>2026-06-10</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="zh" href="https://alongjie.github.io/graphrag/zh/config/yaml/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://alongjie.github.io/graphrag/config/yaml/"/>
+    </url>
+    <url>
+        <loc>https://alongjie.github.io/graphrag/zh/data/operation_dulce/ABOUT/</loc>
+        <lastmod>2026-06-10</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="zh" href="https://alongjie.github.io/graphrag/zh/data/operation_dulce/ABOUT/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://alongjie.github.io/graphrag/data/operation_dulce/ABOUT/"/>
+    </url>
+    <url>
+        <loc>https://alongjie.github.io/graphrag/zh/data/operation_dulce/Operation%20Dulce%20v2%201%201/</loc>
+        <lastmod>2026-06-10</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="zh" href="https://alongjie.github.io/graphrag/zh/data/operation_dulce/Operation%20Dulce%20v2%201%201/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://alongjie.github.io/graphrag/data/operation_dulce/Operation%20Dulce%20v2%201%201/"/>
+    </url>
+    <url>
+        <loc>https://alongjie.github.io/graphrag/zh/examples_notebooks/inputs/operation%20dulce/ABOUT/</loc>
+        <lastmod>2026-06-10</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="zh" href="https://alongjie.github.io/graphrag/zh/examples_notebooks/inputs/operation%20dulce/ABOUT/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://alongjie.github.io/graphrag/examples_notebooks/inputs/operation%20dulce/ABOUT/"/>
+    </url>
+    <url>
+        <loc>https://alongjie.github.io/graphrag/zh/examples_notebooks/inputs/operation%20dulce/Operation%20Dulce%20v2%201%201/</loc>
+        <lastmod>2026-06-10</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="zh" href="https://alongjie.github.io/graphrag/zh/examples_notebooks/inputs/operation%20dulce/Operation%20Dulce%20v2%201%201/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://alongjie.github.io/graphrag/examples_notebooks/inputs/operation%20dulce/Operation%20Dulce%20v2%201%201/"/>
+    </url>
+    <url>
+        <loc>https://alongjie.github.io/graphrag/zh/index/architecture/</loc>
+        <lastmod>2026-06-10</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="zh" href="https://alongjie.github.io/graphrag/zh/index/architecture/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://alongjie.github.io/graphrag/index/architecture/"/>
+    </url>
+    <url>
+        <loc>https://alongjie.github.io/graphrag/zh/index/byog/</loc>
+        <lastmod>2026-06-10</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="zh" href="https://alongjie.github.io/graphrag/zh/index/byog/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://alongjie.github.io/graphrag/index/byog/"/>
+    </url>
+    <url>
+        <loc>https://alongjie.github.io/graphrag/zh/index/default_dataflow/</loc>
+        <lastmod>2026-06-10</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="zh" href="https://alongjie.github.io/graphrag/zh/index/default_dataflow/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://alongjie.github.io/graphrag/index/default_dataflow/"/>
+    </url>
+    <url>
+        <loc>https://alongjie.github.io/graphrag/zh/index/inputs/</loc>
+        <lastmod>2026-06-10</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="zh" href="https://alongjie.github.io/graphrag/zh/index/inputs/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://alongjie.github.io/graphrag/index/inputs/"/>
+    </url>
+    <url>
+        <loc>https://alongjie.github.io/graphrag/zh/index/methods/</loc>
+        <lastmod>2026-06-10</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="zh" href="https://alongjie.github.io/graphrag/zh/index/methods/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://alongjie.github.io/graphrag/index/methods/"/>
+    </url>
+    <url>
+        <loc>https://alongjie.github.io/graphrag/zh/index/outputs/</loc>
+        <lastmod>2026-06-10</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="zh" href="https://alongjie.github.io/graphrag/zh/index/outputs/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://alongjie.github.io/graphrag/index/outputs/"/>
+    </url>
+    <url>
+        <loc>https://alongjie.github.io/graphrag/zh/index/overview/</loc>
+        <lastmod>2026-06-10</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="zh" href="https://alongjie.github.io/graphrag/zh/index/overview/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://alongjie.github.io/graphrag/index/overview/"/>
+    </url>
+    <url>
+        <loc>https://alongjie.github.io/graphrag/zh/prompt_tuning/auto_prompt_tuning/</loc>
+        <lastmod>2026-06-10</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="zh" href="https://alongjie.github.io/graphrag/zh/prompt_tuning/auto_prompt_tuning/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://alongjie.github.io/graphrag/prompt_tuning/auto_prompt_tuning/"/>
+    </url>
+    <url>
+        <loc>https://alongjie.github.io/graphrag/zh/prompt_tuning/manual_prompt_tuning/</loc>
+        <lastmod>2026-06-10</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="zh" href="https://alongjie.github.io/graphrag/zh/prompt_tuning/manual_prompt_tuning/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://alongjie.github.io/graphrag/prompt_tuning/manual_prompt_tuning/"/>
+    </url>
+    <url>
+        <loc>https://alongjie.github.io/graphrag/zh/prompt_tuning/overview/</loc>
+        <lastmod>2026-06-10</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="zh" href="https://alongjie.github.io/graphrag/zh/prompt_tuning/overview/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://alongjie.github.io/graphrag/prompt_tuning/overview/"/>
+    </url>
+    <url>
+        <loc>https://alongjie.github.io/graphrag/zh/query/drift_search/</loc>
+        <lastmod>2026-06-10</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="zh" href="https://alongjie.github.io/graphrag/zh/query/drift_search/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://alongjie.github.io/graphrag/query/drift_search/"/>
+    </url>
+    <url>
+        <loc>https://alongjie.github.io/graphrag/zh/query/global_search/</loc>
+        <lastmod>2026-06-10</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="zh" href="https://alongjie.github.io/graphrag/zh/query/global_search/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://alongjie.github.io/graphrag/query/global_search/"/>
+    </url>
+    <url>
+        <loc>https://alongjie.github.io/graphrag/zh/query/local_search/</loc>
+        <lastmod>2026-06-10</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="zh" href="https://alongjie.github.io/graphrag/zh/query/local_search/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://alongjie.github.io/graphrag/query/local_search/"/>
+    </url>
+    <url>
+        <loc>https://alongjie.github.io/graphrag/zh/query/overview/</loc>
+        <lastmod>2026-06-10</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="zh" href="https://alongjie.github.io/graphrag/zh/query/overview/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://alongjie.github.io/graphrag/query/overview/"/>
+    </url>
+    <url>
+        <loc>https://alongjie.github.io/graphrag/zh/query/question_generation/</loc>
+        <lastmod>2026-06-10</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="zh" href="https://alongjie.github.io/graphrag/zh/query/question_generation/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://alongjie.github.io/graphrag/query/question_generation/"/>
+    </url>
+    <url>
+        <loc>https://alongjie.github.io/graphrag/zh/query/notebooks/overview/</loc>
+        <lastmod>2026-06-10</lastmod>
+        <changefreq>daily</changefreq>
+        <xhtml:link rel="alternate" hreflang="zh" href="https://alongjie.github.io/graphrag/zh/query/notebooks/overview/"/>
+        <xhtml:link rel="alternate" hreflang="en" href="https://alongjie.github.io/graphrag/query/notebooks/overview/"/>
+    </url>
+</urlset>
